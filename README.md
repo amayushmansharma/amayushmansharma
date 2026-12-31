@@ -17,32 +17,8 @@ I’m a first-year B.Tech CSE (AI/ML) student at **Bosscoder School of Technolog
 
 I like projects that feel fun to use: games, webcam controls and desktop tools. I’m still building my fundamentals, and I use AI coding tools while working to understand the code they write.
 
-## 🚀 Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
 
-### 🌀 The Maze
-A 3D maze exploration game in the browser, with co-op over WebRTC.
-
-`TypeScript` `React` `Three.js` `PeerJS`
-
-**[▶ Play](https://the-maze-orpin.vercel.app/)** · **[Code](https://github.com/amayushmansharma/the-maze)**
-
-</td>
-<td width="50%" valign="top">
-
-### 🖐️ HandDrive
-Drive a car in your browser using hand gestures through your webcam.
-
-`React` `TypeScript` `Three.js` `MediaPipe`
-
-**[▶ Play](https://handrive-eta.vercel.app/)** · Source is private
-
-</td>
-</tr>
-</table>
 
 ## 🛠️ On my workbench
 
